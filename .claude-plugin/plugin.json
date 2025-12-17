@@ -1,0 +1,22 @@
+{
+  "name": "claude-react-generator",
+  "version": "1.0.0",
+  "description": "React component and hook generation skill for Claude Code",
+  "author": {
+    "name": "IncomeStreamSurfer",
+    "url": "https://github.com/IncomeStreamSurfer"
+  },
+  "homepage": "https://github.com/IncomeStreamSurfer/claude-react-generator",
+  "repository": "https://github.com/IncomeStreamSurfer/claude-react-generator",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "component",
+    "hooks",
+    "typescript",
+    "jsx",
+    "frontend",
+    "ui",
+    "generator"
+  ]
+}
